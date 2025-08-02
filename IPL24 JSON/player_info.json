@@ -1,0 +1,1458 @@
+[
+    {
+        "name": "Abhishek Sharma",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/abhishek-sharma-1070183",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Travis Head",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/travis-head-530011",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Rahul Tripathi",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/rahul-tripathi-446763",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Aiden Markram",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/aiden-markram-600498",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Opening Batter"
+    },
+    {
+        "name": "Nitish Kumar Reddy",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/nitish-kumar-reddy-1175496",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium fast",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Heinrich Klaasen\u2020",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/heinrich-klaasen-436757",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Shahbaz Ahmed",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/shahbaz-ahmed-1159711",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Abdul Samad",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/abdul-samad-1175485",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Legbreak",
+        "playingRole": "Batter"
+    },
+    {
+        "name": "Pat Cummins(c)",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/pat-cummins-489889",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Jaydev Unadkat",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/jaydev-unadkat-390484",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Left arm Medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Bhuvneshwar Kumar",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/bhuvneshwar-kumar-326016",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Rahmanullah Gurbaz\u2020",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/rahmanullah-gurbaz-974087",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Sunil Narine",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/sunil-narine-230558",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Venkatesh Iyer",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/venkatesh-iyer-851403",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Shreyas Iyer(c)",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/shreyas-iyer-642519",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak, Legbreak Googly",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Yashasvi Jaiswal",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/yashasvi-jaiswal-1151278",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Legbreak",
+        "playingRole": "Opening Batter"
+    },
+    {
+        "name": "Tom Kohler-Cadmore",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/tom-kohler-cadmore-470633",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Sanju Samson(c)\u2020",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/sanju-samson-425943",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Riyan Parag",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/riyan-parag-1079434",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Legbreak",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Dhruv Jurel",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/dhruv-jurel-1175488",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Ravichandran Ashwin",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/ravichandran-ashwin-26421",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Shimron Hetmyer",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/shimron-hetmyer-670025",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Rovman Powell",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/rovman-powell-820351",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium fast",
+        "playingRole": "Middle order Batter"
+    },
+    {
+        "name": "Trent Boult",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/trent-boult-277912",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Left arm Fast medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Virat Kohli",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/virat-kohli-253802",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Faf du Plessis(c)",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/faf-du-plessis-44828",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Legbreak",
+        "playingRole": "Middle order Batter"
+    },
+    {
+        "name": "Cameron Green",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/cameron-green-1076713",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast medium",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Rajat Patidar",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/rajat-patidar-823703",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Glenn Maxwell",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/glenn-maxwell-325026",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Mahipal Lomror",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/mahipal-lomror-853265",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Dinesh Karthik\u2020",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/dinesh-karthik-30045",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Swapnil Singh",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/swapnil-singh-232292",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Karn Sharma",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/karn-sharma-30288",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Legbreak Googly",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Sanvir Singh",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/sanvir-singh-1132219",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Vijayakanth Viyaskanth",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/vijayakanth-viyaskanth-1153149",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Legbreak",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Atharva Taide",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/atharva-taide-1125958",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Prabhsimran Singh",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/prabhsimran-singh-1161024",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Rilee Rossouw",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/rilee-rossouw-318845",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Shashank Singh",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/shashank-singh-377534",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium, Right arm Offbreak",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Jitesh Sharma(c)\u2020",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/jitesh-sharma-721867",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Ashutosh Sharma",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/ashutosh-sharma-1131978",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Shivam Singh",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/shivam-singh-1380113",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Ruturaj Gaikwad(c)",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/ruturaj-gaikwad-1060380",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Batter"
+    },
+    {
+        "name": "Rachin Ravindra",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/rachin-ravindra-959767",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Daryl Mitchell",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/daryl-mitchell-381743",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Ajinkya Rahane",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/ajinkya-rahane-277916",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Shivam Dube",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/shivam-dube-714451",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Ravindra Jadeja",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/ravindra-jadeja-234675",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Mitchell Santner",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/mitchell-santner-502714",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "MS Dhoni\u2020",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/ms-dhoni-28081",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Shardul Thakur",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/shardul-thakur-475281",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "KL Rahul(c)\u2020",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/kl-rahul-422108",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Devdutt Padikkal",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/devdutt-padikkal-1119026",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Marcus Stoinis",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/marcus-stoinis-325012",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Deepak Hooda",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/deepak-hooda-497121",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Nicholas Pooran",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/nicholas-pooran-604302",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Arshad Khan",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/arshad-khan-1244751",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Left arm Medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Ayush Badoni",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/ayush-badoni-1151270",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Batter"
+    },
+    {
+        "name": "Krunal Pandya",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/krunal-pandya-471342",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Rohit Sharma",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/rohit-sharma-34102",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Dewald Brevis",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/dewald-brevis-1070665",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Legbreak",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Suryakumar Yadav",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/suryakumar-yadav-446507",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium, Right arm Offbreak",
+        "playingRole": "Batter"
+    },
+    {
+        "name": "Ishan Kishan\u2020",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/ishan-kishan-720471",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Hardik Pandya(c)",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/hardik-pandya-625371",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium fast",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Nehal Wadhera",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/nehal-wadhera-1151273",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Legbreak",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Naman Dhir",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/naman-dhir-1287032",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Romario Shepherd",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/romario-shepherd-677077",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast medium",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Donovan Ferreira",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/donovan-ferreira-698315",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Avesh Khan",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/avesh-khan-694211",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Jonny Bairstow\u2020",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/jonny-bairstow-297433",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Sam Curran(c)",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/sam-curran-662973",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Left arm Medium fast",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Jitesh Sharma",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/jitesh-sharma-721867",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Jake Fraser-McGurk",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/jake-fraser-mcgurk-1168049",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Legbreak Googly",
+        "playingRole": "Batter"
+    },
+    {
+        "name": "Abishek Porel",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/abishek-porel-1277545",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Shai Hope",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/shai-hope-581379",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Rishabh Pant(c)\u2020",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/rishabh-pant-931581",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Tristan Stubbs",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/tristan-stubbs-595978",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Batter"
+    },
+    {
+        "name": "Axar Patel",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/axar-patel-554691",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Quinton de Kock\u2020",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/quinton-de-kock-379143",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "KL Rahul(c)",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/kl-rahul-422108",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Yudhvir Singh",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/yudhvir-singh-1206052",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Ravi Bishnoi",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/ravi-bishnoi-1175441",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Legbreak Googly",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Naveen-ul-Haq",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/naveen-ul-haq-793447",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Will Jacks",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/will-jacks-897549",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Mohammed Siraj",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/mohammed-siraj-940973",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "David Warner",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/david-warner-219889",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Legbreak",
+        "playingRole": "Opening Batter"
+    },
+    {
+        "name": "Abishek Porel\u2020",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/abishek-porel-1277545",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Kumar Kushagra",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/kumar-kushagra-1207295",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Axar Patel(c)",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/axar-patel-554691",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Rasikh Salam",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/rasikh-salam-1161489",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Kuldeep Yadav",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/kuldeep-yadav-559235",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Left arm Wrist spin",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Mukesh Kumar",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/mukesh-kumar-926851",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Ishant Sharma",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/ishant-sharma-236779",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Jos Buttler",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/jos-buttler-308967",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Shubham Dubey",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/shubham-dubey-1252585",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Middle order Batter"
+    },
+    {
+        "name": "Moeen Ali",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/moeen-ali-8917",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Sameer Rizvi",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/sameer-rizvi-1175489",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Batter"
+    },
+    {
+        "name": "Phil Salt\u2020",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/phil-salt-669365",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Nitish Rana",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/nitish-rana-604527",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Medium, Right arm Offbreak, Legbreak",
+        "playingRole": "Middle order Batter"
+    },
+    {
+        "name": "Andre Russell",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/andre-russell-276298",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Rinku Singh",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/rinku-singh-723105",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Middle order Batter"
+    },
+    {
+        "name": "Ramandeep Singh",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/ramandeep-singh-1079470",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Middle order Batter"
+    },
+    {
+        "name": "Mitchell Starc",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/mitchell-starc-311592",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Left arm Fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Tilak Varma",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/tilak-varma-1170265",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Tim David",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/tim-david-892749",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Middle order Batter"
+    },
+    {
+        "name": "Anshul Kamboj",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/anshul-kamboj-1175428",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Piyush Chawla",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/piyush-chawla-32966",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Legbreak",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Sai Sudharsan",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/sai-sudharsan-1151288",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Legbreak",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Shubman Gill(c)",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/shubman-gill-1070173",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Opening Batter"
+    },
+    {
+        "name": "David Miller",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/david-miller-321777",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Middle order Batter"
+    },
+    {
+        "name": "M Shahrukh Khan",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/m-shahrukh-khan-719719",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Batter"
+    },
+    {
+        "name": "Liam Livingstone",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/liam-livingstone-403902",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak, Legbreak",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Harshal Patel",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/harshal-patel-390481",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Rahul Chahar",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/rahul-chahar-1064812",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Legbreak Googly",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Arshdeep Singh",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/arshdeep-singh-1125976",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Left arm Medium fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Quinton de Kock",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/quinton-de-kock-379143",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Gulbadin Naib",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/gulbadin-naib-352048",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium fast",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Mayank Agarwal",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/mayank-agarwal-398438",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Batter"
+    },
+    {
+        "name": "Marco Jansen",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/marco-jansen-696401",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Left arm Medium fast",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Angkrish Raghuvanshi",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/angkrish-raghuvanshi-1292495",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Arshin Kulkarni",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/arshin-kulkarni-1403153",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Ashton Turner",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/ashton-turner-500268",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Middle order Batter"
+    },
+    {
+        "name": "Tushar Deshpande",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/tushar-deshpande-822553",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Richard Gleeson",
+        "team": "CSK",
+        "link": "https://www.espncricinfo.com/cricketers/richard-gleeson-473191",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Jonny Bairstow",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/jonny-bairstow-297433",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Jitesh Sharma\u2020",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/jitesh-sharma-721867",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Harpreet Brar",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/harpreet-brar-1168641",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Kagiso Rabada",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/kagiso-rabada-550215",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Wriddhiman Saha\u2020",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/wriddhiman-saha-279810",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Rahul Tewatia",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/rahul-tewatia-423838",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Legbreak",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Rashid Khan",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/rashid-khan-793463",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Legbreak Googly",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Vijay Shankar",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/vijay-shankar-477021",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Manav Suthar",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/manav-suthar-1175426",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Mohit Sharma",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/mohit-sharma-537119",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Noor Ahmad",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/noor-ahmad-1182529",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Left arm Wrist spin",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Manish Pandey",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/manish-pandey-290630",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Vaibhav Arora",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/vaibhav-arora-1209292",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Gerald Coetzee",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/gerald-coetzee-596010",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Jasprit Bumrah",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/jasprit-bumrah-625383",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Anmolpreet Singh",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/anmolpreet-singh-851261",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Batter"
+    },
+    {
+        "name": "Mohammad Nabi",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/mohammad-nabi-25913",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Prithvi Shaw",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/prithvi-shaw-1070168",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Opening Batter"
+    },
+    {
+        "name": "Lizaad Williams",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/lizaad-williams-379887",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Medium fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Luke Wood",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/luke-wood-573170",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Left arm Fast medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Azmatullah Omarzai",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/azmatullah-omarzai-819429",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium fast",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Sai Kishore",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/sai-kishore-1048739",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Harpreet Singh",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/harpreet-singh-340854",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Batter"
+    },
+    {
+        "name": "Suyash Prabhudessai",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/suyash-prabhudessai-1083851",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Lockie Ferguson",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/lockie-ferguson-493773",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Washington Sundar",
+        "team": "SRH",
+        "link": "https://www.espncricinfo.com/cricketers/washington-sundar-719715",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Lalit Yadav",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/lalit-yadav-930189",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Anrich Nortje",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/anrich-nortje-481979",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Abhinav Manohar",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/abhinav-manohar-778963",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Legbreak Googly",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Spencer Johnson",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/spencer-johnson-1123718",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Left arm Fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Sumit Kumar",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/sumit-kumar-1159734",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium fast",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Saurav Chauhan",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/saurav-chauhan-1287369",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Anuj Rawat",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/anuj-rawat-1123073",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Vijaykumar Vyshak",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/vijaykumar-vyshak-777815",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Tanush Kotian",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/tanush-kotian-1125960",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Keshav Maharaj",
+        "team": "RR",
+        "link": "https://www.espncricinfo.com/cricketers/keshav-maharaj-267724",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Akash Deep",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/akash-deep-1176959",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast medium",
+        "playingRole": "Bowling Allrounder"
+    },
+    {
+        "name": "Matthew Wade\u2020",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/matthew-wade-230193",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Shikhar Dhawan(c)",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/shikhar-dhawan-28235",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Opening Batter"
+    },
+    {
+        "name": "Sam Curran",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/sam-curran-662973",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Left arm Medium fast",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Sikandar Raza",
+        "team": "PBKS",
+        "link": "https://www.espncricinfo.com/cricketers/sikandar-raza-299572",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak, Legbreak",
+        "playingRole": "Batting Allrounder"
+    },
+    {
+        "name": "Anukul Roy",
+        "team": "KKR",
+        "link": "https://www.espncricinfo.com/cricketers/anukul-roy-1079839",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Kane Williamson",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/kane-williamson-277906",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "BR Sharath\u2020",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/br-sharath-917231",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Darshan Nalkande",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/darshan-nalkande-1111917",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Umesh Yadav",
+        "team": "GT",
+        "link": "https://www.espncricinfo.com/cricketers/umesh-yadav-376116",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Jhye Richardson",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/jhye-richardson-774223",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Mitchell Marsh",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/mitchell-marsh-272450",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium",
+        "playingRole": "Allrounder"
+    },
+    {
+        "name": "Anuj Rawat\u2020",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/anuj-rawat-1123073",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Dinesh Karthik",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/dinesh-karthik-30045",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Mayank Dagar",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/mayank-dagar-942367",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Reece Topley",
+        "team": "RCB",
+        "link": "https://www.espncricinfo.com/cricketers/reece-topley-461632",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Left arm Fast medium",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Akash Madhwal",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/akash-madhwal-1206039",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Right arm Medium fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "KL Rahul",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/kl-rahul-422108",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Wicketkeeper",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Nicholas Pooran(c)",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/nicholas-pooran-604302",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Right arm Offbreak",
+        "playingRole": "Wicketkeeper Batter"
+    },
+    {
+        "name": "Mohsin Khan",
+        "team": "LSG",
+        "link": "https://www.espncricinfo.com/cricketers/mohsin-khan-1132005",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Left arm Medium fast",
+        "playingRole": "Bowler"
+    },
+    {
+        "name": "Ricky Bhui",
+        "team": "DC",
+        "link": "https://www.espncricinfo.com/cricketers/ricky-bhui-642531",
+        "battingStyle": "Right hand Bat",
+        "bowlingStyle/WK": "Legbreak Googly",
+        "playingRole": "Top order Batter"
+    },
+    {
+        "name": "Shams Mulani",
+        "team": "MI",
+        "link": "https://www.espncricinfo.com/cricketers/shams-mulani-1131607",
+        "battingStyle": "Left hand Bat",
+        "bowlingStyle/WK": "Slow Left arm Orthodox",
+        "playingRole": "Allrounder"
+    }
+]
